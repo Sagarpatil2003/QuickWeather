@@ -26,3 +26,4 @@ function useFetch(url) {
    }, [url])
 
 }
+export default useFetch
